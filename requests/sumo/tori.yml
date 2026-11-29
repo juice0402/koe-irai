@@ -1,5 +1,6 @@
 # 紙一重（sumo）：② 取組の曲（約30秒のループをたくさん・毎回ランダム）。11/30 しょーくん「戦闘が長く続かない」「量を作って飽きがこないバリエーション」
-# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は同じ方向の clip を足して全部で12曲（ためしの曲もそのまま使う）
+# ためし：clip で3つの方向（約18円）→ 11/30 しょーくんが C（和楽器×ロック）をえらんだ → 本番は C の方向で11本足して12曲（tori-c・tori-c2〜c12・約66円）
+# 足す11本は、調・BPM・主役の楽器を少しずつ変えて飽きないように。ためしの3本は kept/sumo/lyria-2026-11-30/ にも残す
 # A 和太鼓の迫力／B 津軽三味線の速いバトル／C 和楽器×ロック
 engine: lyria
 model: lyria-3-clip-preview
@@ -22,4 +23,70 @@ songs:
       Japanese rock for an intense sumo bout in a paper-sumo game.
       Electric guitar riffs and bass with taiko drums and a rock drum kit, a shamisen lead melody.
       A minor, 145 BPM, steady tempo. Energetic and cool, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c2
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Distorted electric guitar power chords and bass with taiko drums and a rock drum kit, an aggressive shamisen lead.
+      D minor, 150 BPM, steady tempo. Fierce and exciting, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c3
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Electric guitar riffs, bass and rock drums with taiko accents, a soaring shinobue bamboo flute lead.
+      E minor, 140 BPM, steady tempo. Heroic and bright, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c4
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      A fast koto riff doubled by electric guitar, bass, rock drums and big taiko hits.
+      G minor, 145 BPM, steady tempo. Sharp and cool, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c5
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Heavy rock drums and odaiko, chugging electric guitar, a powerful shakuhachi lead melody.
+      A minor, 155 BPM, steady tempo. Intense and dramatic, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c6
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Taiko-heavy rock: odaiko and shime-daiko with a rock drum kit, electric guitar power chords, shamisen fills.
+      B minor, 138 BPM, steady tempo. Pounding and proud, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c7
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Modern Japanese rock with a punchy synth bass, electric guitar, rock drums, taiko and a shamisen lead.
+      C minor, 148 BPM, steady tempo. Stylish and driving, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c8
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      A duel between a fast Tsugaru-style shamisen and an electric guitar, trading riffs over rock drums and taiko.
+      F-sharp minor, 152 BPM, steady tempo. Competitive and thrilling, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c9
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Half-time heavy groove: big odaiko, crunchy electric guitar, deep bass, shamisen stabs.
+      D minor, 135 BPM, steady tempo. Weighty, like two giants pushing, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c10
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Fast punk-rock energy: driving drums, buzzing guitars, taiko, a bright shinobue melody.
+      E minor, 160 BPM, steady tempo. Wild and fun, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c11
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Electric guitar and koto playing a heroic melody in harmony, bass, rock drums, taiko rolls.
+      A minor, 142 BPM, steady tempo. Heroic and uplifting, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c12
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Shamisen and electric guitar playing a riff in unison, answered by taiko drum breaks, rock drums and bass.
+      G minor, 146 BPM, steady tempo. Tight and punchy, high energy from the very first second, no intro.
       Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
