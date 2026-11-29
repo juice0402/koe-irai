@@ -1,0 +1,25 @@
+# 紙一重（sumo）：④ 福箱の曲（福箱を開ける画面・約30秒のループ）。11/30 しょーくん「②と同じ理由で30秒ループでいい」「容量の削減にもなる」
+# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は同じ方向の clip を足して全部で3曲（ためしの曲もそのまま使う）
+# A きらきら（琴・鈴）／B お祭り（篠笛・鉦）／C ドキドキ（太鼓の連打）
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: fuku-a
+    prompt: >-
+      Sparkling, magical music for opening a lucky golden lacquer treasure box in a Japanese paper-sumo game.
+      Koto glissandos, small suzu bells, celesta-like sparkle, light taiko and soft shamisen.
+      C major pentatonic, 110 BPM, steady tempo. Exciting, lucky, festive and bright.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
+  - id: fuku-b
+    prompt: >-
+      Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game.
+      Shinobue bamboo flute melody, kane gong, taiko drums, handclaps.
+      G major pentatonic, 125 BPM, steady tempo. Lively, happy and celebratory.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: fuku-c
+    prompt: >-
+      Thrilling, heart-pounding music for opening a lucky treasure box in a Japanese paper-sumo game.
+      Rapid shime-daiko rolls, koto stabs, driving shamisen, a bright shinobue phrase.
+      D minor with bright major moments, 130 BPM, steady tempo. Suspenseful and exciting, playful, never scary.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
