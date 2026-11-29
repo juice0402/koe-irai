@@ -1,5 +1,6 @@
 # 紙一重（sumo）：① 部屋の曲（タイトル・部屋・帳面・設定）。11/30 しょーくん「ホーム画面とか選択画面」「有料でしっかりと作り込みたい」
-# ためし：clip で3つの方向（約18円）→ 聞きくらべで しょーくんがえらぶ → 本番は lyria-3.5 で2本（長いループ）
+# ためし：clip で3つの方向（約18円）→ 11/30 しょーくんが C をえらんだ → 本番は C の方向で lyria-3.5 を2本（heya-full・長いループ・約24円）
+# ためしの3本は kept/sumo/lyria-2026-11-30/ にも残す（しょーくん「念のためストック」）
 # A 三味線と鼓でのどか／B 琴と篠笛でやわらか／C 和楽器＋やさしいビート
 engine: lyria
 model: lyria-3-clip-preview
@@ -22,4 +23,13 @@ songs:
       Cozy, stylish background music for the home screen of a modern Japanese paper-sumo game.
       Shamisen and koto phrases over a soft lo-fi hip-hop beat, warm electric bass, gentle brushed drums, a little shakuhachi breath.
       A minor pentatonic, 80 BPM, laid-back and steady, modern Japanese fusion.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
+  - id: heya-full
+    model: lyria-3.5
+    takes: 2
+    prompt: >-
+      Cozy, stylish background music for the home screen of a modern Japanese paper-sumo game.
+      Shamisen and koto phrases over a soft lo-fi hip-hop beat, warm electric bass, gentle brushed drums, a little shakuhachi breath.
+      A minor pentatonic, 80 BPM, laid-back and steady, modern Japanese fusion.
+      About 2 minutes long, with an A section and a B section that keep the same tempo, key and energy from start to end.
       Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
