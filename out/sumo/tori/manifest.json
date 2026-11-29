@@ -178,6 +178,181 @@
           }
         }
       ]
+    },
+    {
+      "id": "tori-c6",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Taiko-heavy rock: odaiko and shime-daiko with a rock drum kit, electric guitar power chords, shamisen fills. B minor, 138 BPM, steady tempo. Pounding and proud, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "4054965d04cbfe97",
+      "takes": [
+        {
+          "file": "tori-c6.mp3",
+          "seconds": 30.772,
+          "text": "tori-c6.txt",
+          "loop": {
+            "file": "tori-c6_loop.mp3",
+            "start": 10.983,
+            "end": 24.902,
+            "seconds": 13.919,
+            "samples": 613815,
+            "score": 0.445,
+            "seam": 0.26,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c7",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Modern Japanese rock with a punchy synth bass, electric guitar, rock drums, taiko and a shamisen lead. C minor, 148 BPM, steady tempo. Stylish and driving, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "572612fa973267b0",
+      "takes": [
+        {
+          "file": "tori-c7.mp3",
+          "seconds": 29.91,
+          "text": "tori-c7.txt",
+          "loop": {
+            "file": "tori-c7_loop.mp3",
+            "start": 12.074,
+            "end": 25.048,
+            "seconds": 12.974,
+            "samples": 572135,
+            "score": 0.631,
+            "seam": 0.145,
+            "song_seconds": 29.91
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c8",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. A duel between a fast Tsugaru-style shamisen and an electric guitar, trading riffs over rock drums and taiko. F-sharp minor, 152 BPM, steady tempo. Competitive and thrilling, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "81bab7a944ddc0f3",
+      "takes": [
+        {
+          "file": "tori-c8.mp3",
+          "seconds": 30.772,
+          "text": "tori-c8.txt",
+          "loop": {
+            "file": "tori-c8_loop.mp3",
+            "start": 2.879,
+            "end": 17.153,
+            "seconds": 14.273,
+            "samples": 629456,
+            "score": 0.576,
+            "seam": 0.063,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c9",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Half-time heavy groove: big odaiko, crunchy electric guitar, deep bass, shamisen stabs. D minor, 135 BPM, steady tempo. Weighty, like two giants pushing, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "80d8c11326ecdfb5",
+      "takes": [
+        {
+          "file": "tori-c9.mp3",
+          "seconds": 30.772,
+          "text": "tori-c9.txt",
+          "loop": {
+            "file": "tori-c9_loop.mp3",
+            "start": 7.988,
+            "end": 22.211,
+            "seconds": 14.223,
+            "samples": 627248,
+            "score": 0.406,
+            "seam": 0.151,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c10",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Fast punk-rock energy: driving drums, buzzing guitars, taiko, a bright shinobue melody. E minor, 160 BPM, steady tempo. Wild and fun, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "11630e972786a124",
+      "takes": [
+        {
+          "file": "tori-c10.mp3",
+          "seconds": 30.772,
+          "text": "tori-c10.txt",
+          "loop": {
+            "file": "tori-c10_loop.mp3",
+            "start": 14.954,
+            "end": 28.83,
+            "seconds": 13.876,
+            "samples": 611936,
+            "score": 0.421,
+            "seam": 0.246,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c11",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Electric guitar and koto playing a heroic melody in harmony, bass, rock drums, taiko rolls. A minor, 142 BPM, steady tempo. Heroic and uplifting, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "ed7c1c9ccae45d67",
+      "takes": [
+        {
+          "file": "tori-c11.mp3",
+          "seconds": 30.772,
+          "text": "tori-c11.txt",
+          "loop": {
+            "file": "tori-c11_loop.mp3",
+            "start": 13.537,
+            "end": 27.481,
+            "seconds": 13.943,
+            "samples": 614902,
+            "score": 0.472,
+            "seam": 0.087,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "tori-c12",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Japanese rock for an intense sumo bout in a paper-sumo game. Shamisen and electric guitar playing a riff in unison, answered by taiko drum breaks, rock drums and bass. G minor, 146 BPM, steady tempo. Tight and punchy, high energy from the very first second, no intro. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "63c50a403e1aa0b8",
+      "takes": [
+        {
+          "file": "tori-c12.mp3",
+          "seconds": 30.563,
+          "text": "tori-c12.txt",
+          "loop": {
+            "file": "tori-c12_loop.mp3",
+            "start": 11.726,
+            "end": 26.32,
+            "seconds": 14.594,
+            "samples": 643587,
+            "score": 0.377,
+            "seam": 0.031,
+            "song_seconds": 30.563
+          }
+        }
+      ]
     }
   ]
 }
