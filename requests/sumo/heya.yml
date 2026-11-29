@@ -1,0 +1,25 @@
+# 紙一重（sumo）：① 部屋の曲（タイトル・部屋・帳面・設定）。11/30 しょーくん「ホーム画面とか選択画面」「有料でしっかりと作り込みたい」
+# ためし：clip で3つの方向（約18円）→ 聞きくらべで しょーくんがえらぶ → 本番は lyria-3.5 で2本（長いループ）
+# A 三味線と鼓でのどか／B 琴と篠笛でやわらか／C 和楽器＋やさしいビート
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: heya-a
+    prompt: >-
+      Calm, warm background music for the home screen of a Japanese paper-sumo game: a quiet wooden sumo stable in the morning.
+      Shamisen plucking a gentle, friendly melody, kotsuzumi hand drum accents, a soft taiko heartbeat, a little shinobue bamboo flute.
+      D minor pentatonic, 84 BPM, relaxed and steady, traditional Japanese, unhurried and homely.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
+  - id: heya-b
+    prompt: >-
+      Gentle, bright background music for the home screen of a Japanese paper-sumo game: sunlight on washi paper and tatami.
+      Koto melody with soft shinobue bamboo flute answering, light hand percussion, warm low koto bass notes.
+      G major pentatonic, 90 BPM, steady tempo, soft and pleasant, traditional Japanese.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
+  - id: heya-c
+    prompt: >-
+      Cozy, stylish background music for the home screen of a modern Japanese paper-sumo game.
+      Shamisen and koto phrases over a soft lo-fi hip-hop beat, warm electric bass, gentle brushed drums, a little shakuhachi breath.
+      A minor pentatonic, 80 BPM, laid-back and steady, modern Japanese fusion.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.
