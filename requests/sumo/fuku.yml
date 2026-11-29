@@ -1,5 +1,6 @@
 # 紙一重（sumo）：④ 福箱の曲（福箱を開ける画面・約30秒のループ）。11/30 しょーくん「②と同じ理由で30秒ループでいい」「容量の削減にもなる」
-# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は同じ方向の clip を足して全部で3曲（ためしの曲もそのまま使う）
+# ためし：clip で3つの方向（約18円）→ 11/30 しょーくんが B をえらんだ → 本番は B の方向の clip を2本足して3曲（fuku-b・fuku-b2・fuku-b3・約12円）
+# ためしの3本は kept/sumo/lyria-2026-11-30/ にも残す
 # A きらきら（琴・鈴）／B お祭り（篠笛・鉦）／C ドキドキ（太鼓の連打）
 engine: lyria
 model: lyria-3-clip-preview
@@ -22,4 +23,16 @@ songs:
       Thrilling, heart-pounding music for opening a lucky treasure box in a Japanese paper-sumo game.
       Rapid shime-daiko rolls, koto stabs, driving shamisen, a bright shinobue phrase.
       D minor with bright major moments, 130 BPM, steady tempo. Suspenseful and exciting, playful, never scary.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: fuku-b2
+    prompt: >-
+      Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game.
+      Shinobue bamboo flute melody, kane gong, taiko drums, handclaps, a little plucked shamisen.
+      D major pentatonic, 120 BPM, steady tempo. Lively, happy and celebratory.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: fuku-b3
+    prompt: >-
+      Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game.
+      Shinobue bamboo flute melody with koto glissando accents, kane gong, taiko drums, handclaps.
+      F major pentatonic, 130 BPM, steady tempo. Lively, happy and celebratory.
       Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
