@@ -1,0 +1,25 @@
+# 紙一重（sumo）：③ 力士の画面の曲（力士・名前・称号・見た目・切る）。11/30 しょーくん「雅で優雅な和風の旋律」
+# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は lyria-3.5 で2本（長いループ）。知っている曲に似て聞こえたら使わない
+# A 琴と尺八の二重奏・波がよせてはかえす／B 琴ひとつで澄んだ音／C 琴・笙・龍笛で雅楽寄り
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: kiri-a
+    prompt: >-
+      Elegant, graceful Japanese duet of koto and shakuhachi for a calm crafting screen in a paper-sumo game: cutting a figure out of washi paper.
+      A calm sea in spring, gentle waves rolling in and out. Flowing koto arpeggios answered by a lyrical, singing shakuhachi melody.
+      Japanese in-scale mode on D, 72 BPM, steady tempo. Refined, serene, courtly and luxurious.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: kiri-b
+    prompt: >-
+      Solo koto, clear and serene, for a calm crafting screen in a paper-sumo game: cutting a figure out of washi paper.
+      A graceful koto melody with delicate tremolo and soft harmonics, supported by gentle low bass-koto notes.
+      G minor pentatonic, 76 BPM, steady tempo. Elegant, quiet, refined and focused.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: kiri-c
+    prompt: >-
+      Elegant ancient Japanese court music for a calm crafting screen in a paper-sumo game.
+      Sustained sho mouth-organ chords, a lyrical ryuteki flute melody, koto arpeggios, light kakko drum taps.
+      Slow 64 BPM, steady tempo, D mode. Graceful, noble, luxurious and dreamy, gagaku-inspired.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
