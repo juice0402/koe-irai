@@ -78,6 +78,56 @@
           }
         }
       ]
+    },
+    {
+      "id": "fuku-b2",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game. Shinobue bamboo flute melody, kane gong, taiko drums, handclaps, a little plucked shamisen. D major pentatonic, 120 BPM, steady tempo. Lively, happy and celebratory. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "d21929daa4a64fa2",
+      "takes": [
+        {
+          "file": "fuku-b2.mp3",
+          "seconds": 30.772,
+          "text": "fuku-b2.txt",
+          "loop": {
+            "file": "fuku-b2_loop.mp3",
+            "start": 5.898,
+            "end": 21.896,
+            "seconds": 15.998,
+            "samples": 705522,
+            "score": 0.628,
+            "seam": 0.284,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuku-b3",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game. Shinobue bamboo flute melody with koto glissando accents, kane gong, taiko drums, handclaps. F major pentatonic, 130 BPM, steady tempo. Lively, happy and celebratory. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "3d38ff678eb19a0e",
+      "takes": [
+        {
+          "file": "fuku-b3.mp3",
+          "seconds": 27.35,
+          "text": "fuku-b3.txt",
+          "loop": {
+            "file": "fuku-b3_loop.mp3",
+            "start": 1.649,
+            "end": 16.418,
+            "seconds": 14.77,
+            "samples": 651345,
+            "score": 0.66,
+            "seam": 0.479,
+            "song_seconds": 27.35
+          }
+        }
+      ]
     }
   ]
 }

@@ -78,6 +78,46 @@
           }
         }
       ]
+    },
+    {
+      "id": "kiri-full",
+      "model": "lyria-3.5",
+      "prompt": "Elegant, graceful Japanese duet of koto and shakuhachi for a calm crafting screen in a paper-sumo game: cutting a figure out of washi paper. A calm sea in spring, gentle waves rolling in and out. Flowing koto arpeggios answered by a lyrical, singing shakuhachi melody, soft low koto bass. Japanese in-scale mode on D, 72 BPM, steady tempo. Refined, serene, courtly and luxurious. About 2 minutes long, with an A section and a B section that keep the same tempo, key and energy from start to end. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "cdb23123230199dd",
+      "takes": [
+        {
+          "file": "kiri-full.mp3",
+          "seconds": 121.731,
+          "text": "kiri-full.txt",
+          "loop": {
+            "file": "kiri-full_loop.mp3",
+            "start": 30.488,
+            "end": 95.352,
+            "seconds": 64.864,
+            "samples": 2860496,
+            "score": 0.854,
+            "seam": 0.142,
+            "song_seconds": 121.731
+          }
+        },
+        {
+          "file": "kiri-full_2.mp3",
+          "seconds": 118.648,
+          "text": "kiri-full_2.txt",
+          "loop": {
+            "file": "kiri-full_2_loop.mp3",
+            "start": 23.963,
+            "end": 87.294,
+            "seconds": 63.331,
+            "samples": 2792905,
+            "score": 0.647,
+            "seam": 0.639,
+            "song_seconds": 118.648
+          }
+        }
+      ]
     }
   ]
 }

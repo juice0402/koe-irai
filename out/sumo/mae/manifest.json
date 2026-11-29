@@ -78,6 +78,46 @@
           }
         }
       ]
+    },
+    {
+      "id": "mae-full",
+      "model": "lyria-3.5",
+      "prompt": "Eager, confident music for choosing a match in a Japanese paper-sumo game: getting ready to step into the ring. Driving shamisen ostinato riff, taiko drums and shime-daiko keeping a tight rhythm, short shinobue phrases. A minor, 120 BPM, steady tempo, energetic and ready to fight, traditional Japanese. About 2 minutes long, with an A section and a B section that keep the same tempo, key and energy from start to end. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "482c63daf0fedaaa",
+      "takes": [
+        {
+          "file": "mae-full.mp3",
+          "seconds": 121.234,
+          "text": "mae-full.txt",
+          "loop": {
+            "file": "mae-full_loop.mp3",
+            "start": 44.954,
+            "end": 108.954,
+            "seconds": 64,
+            "samples": 2822399,
+            "score": 0.894,
+            "seam": 0.537,
+            "song_seconds": 121.234
+          }
+        },
+        {
+          "file": "mae-full_2.mp3",
+          "seconds": 119.014,
+          "text": "mae-full_2.txt",
+          "loop": {
+            "file": "mae-full_2_loop.mp3",
+            "start": 34.482,
+            "end": 90.579,
+            "seconds": 56.098,
+            "samples": 2473900,
+            "score": 0.847,
+            "seam": 0.089,
+            "song_seconds": 119.014
+          }
+        }
+      ]
     }
   ]
 }
