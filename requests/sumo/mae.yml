@@ -1,0 +1,25 @@
+# 紙一重（sumo）：① 勝負を選んでからの曲（勝負の画面・巡業／本場所／稽古・力士えらび → 取組の前まで）。11/30 しょーくん「勝負を選んでから、別の曲にしてもいい」
+# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は lyria-3.5 で2本（長いループ）
+# A 和太鼓がじわじわ迫る／B 三味線の速いリフ／C 拍子木と低い太鼓の静かな緊張
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: mae-a
+    prompt: >-
+      Anticipation before a sumo bout in a Japanese paper-sumo game: choosing the opponent and stepping toward the ring.
+      Deep taiko drums with an insistent pulse, odaiko rolls, shime-daiko patterns, long shakuhachi tones above.
+      E minor, 100 BPM, steady tempo. Tense but not scary, focused, ceremonial and proud.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: mae-b
+    prompt: >-
+      Eager, confident music for choosing a match in a Japanese paper-sumo game.
+      Driving shamisen ostinato riff, taiko drums and shime-daiko keeping a tight rhythm, short shinobue phrases.
+      A minor, 120 BPM, steady tempo, energetic and ready to fight, traditional Japanese.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: mae-c
+    prompt: >-
+      Quiet tension before a sumo bout in a Japanese paper-sumo game: the hush of the arena, holding breath.
+      Hyoshigi wooden clapper ticks, low taiko pulses, sparse plucked shamisen notes, breathy shakuhachi.
+      D minor, 90 BPM, steady tempo, minimal, ceremonial and focused.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.

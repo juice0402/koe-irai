@@ -1,0 +1,25 @@
+# 紙一重（sumo）：② 取組の曲（約30秒のループをたくさん・毎回ランダム）。11/30 しょーくん「戦闘が長く続かない」「量を作って飽きがこないバリエーション」
+# ためし：clip で3つの方向（約18円）→ えらぶ → 本番は同じ方向の clip を足して全部で12曲（ためしの曲もそのまま使う）
+# A 和太鼓の迫力／B 津軽三味線の速いバトル／C 和楽器×ロック
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: tori-a
+    prompt: >-
+      Powerful Japanese taiko drum ensemble for an intense sumo bout in a paper-sumo game.
+      Big odaiko hits, fast shime-daiko patterns, chappa cymbals, a bold shinobue melody on top.
+      D minor, 140 BPM, steady tempo. Heroic, punchy, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-b
+    prompt: >-
+      Fast Tsugaru-style shamisen battle music for an intense sumo bout in a paper-sumo game.
+      Aggressive strummed and slapped shamisen riffs, taiko drums, driving percussion.
+      E minor, 150 BPM, steady tempo. Exciting, competitive, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
+  - id: tori-c
+    prompt: >-
+      Japanese rock for an intense sumo bout in a paper-sumo game.
+      Electric guitar riffs and bass with taiko drums and a rock drum kit, a shamisen lead melody.
+      A minor, 145 BPM, steady tempo. Energetic and cool, high energy from the very first second, no intro.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.
