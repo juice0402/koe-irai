@@ -1,0 +1,83 @@
+{
+  "game": "sumo",
+  "set": "heya",
+  "engine": "lyria",
+  "request": "requests/sumo/heya.yml",
+  "songs": [
+    {
+      "id": "heya-a",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Calm, warm background music for the home screen of a Japanese paper-sumo game: a quiet wooden sumo stable in the morning. Shamisen plucking a gentle, friendly melody, kotsuzumi hand drum accents, a soft taiko heartbeat, a little shinobue bamboo flute. D minor pentatonic, 84 BPM, relaxed and steady, traditional Japanese, unhurried and homely. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.",
+      "loop": true,
+      "wav": false,
+      "key": "30e5574a9b8e2efe",
+      "takes": [
+        {
+          "file": "heya-a.mp3",
+          "seconds": 30.772,
+          "text": "heya-a.txt",
+          "loop": {
+            "file": "heya-a_loop.mp3",
+            "start": 4.342,
+            "end": 27.2,
+            "seconds": 22.858,
+            "samples": 1008016,
+            "score": 0.642,
+            "seam": 0.081,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "heya-b",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Gentle, bright background music for the home screen of a Japanese paper-sumo game: sunlight on washi paper and tatami. Koto melody with soft shinobue bamboo flute answering, light hand percussion, warm low koto bass notes. G major pentatonic, 90 BPM, steady tempo, soft and pleasant, traditional Japanese. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.",
+      "loop": true,
+      "wav": false,
+      "key": "9b6b5c069d31b879",
+      "takes": [
+        {
+          "file": "heya-b.mp3",
+          "seconds": 30.772,
+          "text": "heya-b.txt",
+          "loop": {
+            "file": "heya-b_loop.mp3",
+            "start": 6.246,
+            "end": 27.579,
+            "seconds": 21.333,
+            "samples": 940792,
+            "score": 0.712,
+            "seam": 0.261,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "heya-c",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Cozy, stylish background music for the home screen of a modern Japanese paper-sumo game. Shamisen and koto phrases over a soft lo-fi hip-hop beat, warm electric bass, gentle brushed drums, a little shakuhachi breath. A minor pentatonic, 80 BPM, laid-back and steady, modern Japanese fusion. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.",
+      "loop": true,
+      "wav": false,
+      "key": "649b81bc2d9934b4",
+      "takes": [
+        {
+          "file": "heya-c.mp3",
+          "seconds": 30.772,
+          "text": "heya-c.txt",
+          "loop": {
+            "file": "heya-c_loop.mp3",
+            "start": 11.076,
+            "end": 29.076,
+            "seconds": 18,
+            "samples": 793782,
+            "score": 0.595,
+            "seam": 0.066,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    }
+  ]
+}

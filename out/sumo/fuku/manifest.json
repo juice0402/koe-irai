@@ -1,0 +1,83 @@
+{
+  "game": "sumo",
+  "set": "fuku",
+  "engine": "lyria",
+  "request": "requests/sumo/fuku.yml",
+  "songs": [
+    {
+      "id": "fuku-a",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Sparkling, magical music for opening a lucky golden lacquer treasure box in a Japanese paper-sumo game. Koto glissandos, small suzu bells, celesta-like sparkle, light taiko and soft shamisen. C major pentatonic, 110 BPM, steady tempo. Exciting, lucky, festive and bright. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts.",
+      "loop": true,
+      "wav": false,
+      "key": "5863c1ab0907bd4d",
+      "takes": [
+        {
+          "file": "fuku-a.mp3",
+          "seconds": 30.615,
+          "text": "fuku-a.txt",
+          "loop": {
+            "file": "fuku-a_loop.mp3",
+            "start": 14.629,
+            "end": 28.539,
+            "seconds": 13.91,
+            "samples": 613428,
+            "score": 0.256,
+            "seam": 0.054,
+            "song_seconds": 30.616
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuku-b",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Cheerful Japanese festival music for opening a lucky treasure box in a paper-sumo game. Shinobue bamboo flute melody, kane gong, taiko drums, handclaps. G major pentatonic, 125 BPM, steady tempo. Lively, happy and celebratory. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "38843becf3d8a572",
+      "takes": [
+        {
+          "file": "fuku-b.mp3",
+          "seconds": 30.772,
+          "text": "fuku-b.txt",
+          "loop": {
+            "file": "fuku-b_loop.mp3",
+            "start": 7.105,
+            "end": 22.465,
+            "seconds": 15.36,
+            "samples": 677374,
+            "score": 0.824,
+            "seam": 0.174,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuku-c",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Thrilling, heart-pounding music for opening a lucky treasure box in a Japanese paper-sumo game. Rapid shime-daiko rolls, koto stabs, driving shamisen, a bright shinobue phrase. D minor with bright major moments, 130 BPM, steady tempo. Suspenseful and exciting, playful, never scary. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "3c21996d0c7832af",
+      "takes": [
+        {
+          "file": "fuku-c.mp3",
+          "seconds": 30.772,
+          "text": "fuku-c.txt",
+          "loop": {
+            "file": "fuku-c_loop.mp3",
+            "start": 10.612,
+            "end": 25.383,
+            "seconds": 14.771,
+            "samples": 651406,
+            "score": 0.514,
+            "seam": 0.228,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    }
+  ]
+}

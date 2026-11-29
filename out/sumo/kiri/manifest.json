@@ -1,0 +1,83 @@
+{
+  "game": "sumo",
+  "set": "kiri",
+  "engine": "lyria",
+  "request": "requests/sumo/kiri.yml",
+  "songs": [
+    {
+      "id": "kiri-a",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Elegant, graceful Japanese duet of koto and shakuhachi for a calm crafting screen in a paper-sumo game: cutting a figure out of washi paper. A calm sea in spring, gentle waves rolling in and out. Flowing koto arpeggios answered by a lyrical, singing shakuhachi melody. Japanese in-scale mode on D, 72 BPM, steady tempo. Refined, serene, courtly and luxurious. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "d616ebe2c890ee6c",
+      "takes": [
+        {
+          "file": "kiri-a.mp3",
+          "seconds": 30.772,
+          "text": "kiri-a.txt",
+          "loop": {
+            "file": "kiri-a_loop.mp3",
+            "start": 9.311,
+            "end": 29.171,
+            "seconds": 19.859,
+            "samples": 875802,
+            "score": 0.455,
+            "seam": 0.233,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiri-b",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Solo koto, clear and serene, for a calm crafting screen in a paper-sumo game: cutting a figure out of washi paper. A graceful koto melody with delicate tremolo and soft harmonics, supported by gentle low bass-koto notes. G minor pentatonic, 76 BPM, steady tempo. Elegant, quiet, refined and focused. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "b130c9a47ca87a31",
+      "takes": [
+        {
+          "file": "kiri-b.mp3",
+          "seconds": 30.772,
+          "text": "kiri-b.txt",
+          "loop": {
+            "file": "kiri-b_loop.mp3",
+            "start": 14.35,
+            "end": 28.174,
+            "seconds": 13.824,
+            "samples": 609632,
+            "score": 0.368,
+            "seam": 0.037,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiri-c",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Elegant ancient Japanese court music for a calm crafting screen in a paper-sumo game. Sustained sho mouth-organ chords, a lyrical ryuteki flute melody, koto arpeggios, light kakko drum taps. Slow 64 BPM, steady tempo, D mode. Graceful, noble, luxurious and dreamy, gagaku-inspired. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "a7c6ffb3b36587b2",
+      "takes": [
+        {
+          "file": "kiri-c.mp3",
+          "seconds": 30.224,
+          "text": "kiri-c.txt",
+          "loop": {
+            "file": "kiri-c_loop.mp3",
+            "start": 1.649,
+            "end": 16.488,
+            "seconds": 14.84,
+            "samples": 654431,
+            "score": 0.338,
+            "seam": 0.003,
+            "song_seconds": 30.224
+          }
+        }
+      ]
+    }
+  ]
+}

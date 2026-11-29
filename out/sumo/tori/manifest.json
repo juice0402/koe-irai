@@ -1,0 +1,7 @@
+{
+  "game": "sumo",
+  "set": "tori",
+  "engine": "lyria",
+  "request": "requests/sumo/tori.yml",
+  "songs": []
+}

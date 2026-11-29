@@ -1,0 +1,83 @@
+{
+  "game": "sumo",
+  "set": "mae",
+  "engine": "lyria",
+  "request": "requests/sumo/mae.yml",
+  "songs": [
+    {
+      "id": "mae-a",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Anticipation before a sumo bout in a Japanese paper-sumo game: choosing the opponent and stepping toward the ring. Deep taiko drums with an insistent pulse, odaiko rolls, shime-daiko patterns, long shakuhachi tones above. E minor, 100 BPM, steady tempo. Tense but not scary, focused, ceremonial and proud. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "7232f0d3176d0cc4",
+      "takes": [
+        {
+          "file": "mae-a.mp3",
+          "seconds": 30.772,
+          "text": "mae-a.txt",
+          "loop": {
+            "file": "mae-a_loop.mp3",
+            "start": 6.641,
+            "end": 21.041,
+            "seconds": 14.4,
+            "samples": 635029,
+            "score": 0.672,
+            "seam": 0.03,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "mae-b",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Eager, confident music for choosing a match in a Japanese paper-sumo game. Driving shamisen ostinato riff, taiko drums and shime-daiko keeping a tight rhythm, short shinobue phrases. A minor, 120 BPM, steady tempo, energetic and ready to fight, traditional Japanese. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "a0c78f5c7cfa4d11",
+      "takes": [
+        {
+          "file": "mae-b.mp3",
+          "seconds": 30.772,
+          "text": "mae-b.txt",
+          "loop": {
+            "file": "mae-b_loop.mp3",
+            "start": 13.096,
+            "end": 29.096,
+            "seconds": 16,
+            "samples": 705616,
+            "score": 0.864,
+            "seam": 0.251,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "mae-c",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Quiet tension before a sumo bout in a Japanese paper-sumo game: the hush of the arena, holding breath. Hyoshigi wooden clapper ticks, low taiko pulses, sparse plucked shamisen notes, breathy shakuhachi. D minor, 90 BPM, steady tempo, minimal, ceremonial and focused. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals, no shouts or chanting.",
+      "loop": true,
+      "wav": false,
+      "key": "376740aaf6b6b1e9",
+      "takes": [
+        {
+          "file": "mae-c.mp3",
+          "seconds": 30.772,
+          "text": "mae-c.txt",
+          "loop": {
+            "file": "mae-c_loop.mp3",
+            "start": 7.802,
+            "end": 29.135,
+            "seconds": 21.333,
+            "samples": 940800,
+            "score": 0.989,
+            "seam": 0.015,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    }
+  ]
+}
