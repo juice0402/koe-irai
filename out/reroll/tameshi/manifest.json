@@ -3,5 +3,81 @@
   "set": "tameshi",
   "engine": "lyria",
   "request": "requests/reroll/tameshi.yml",
-  "songs": []
+  "songs": [
+    {
+      "id": "field-a-heroic",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Grand symphonic adventure theme for a fantasy action game set on sunlit floating grassland islands. Full symphony orchestra: a noble French horn and trumpet melody, sweeping violins, cellos and basses, timpani and snare drum march rhythm, harp glissandos, bright cymbal accents. Heroic, hopeful and majestic, like setting out on a great journey. D major, 126 BPM, steady tempo. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "6487d6b6319cba14",
+      "takes": [
+        {
+          "file": "field-a-heroic.mp3",
+          "seconds": 30.772,
+          "text": "field-a-heroic.txt",
+          "loop": {
+            "file": "field-a-heroic_loop.mp3",
+            "start": 2.786,
+            "end": 18.025,
+            "seconds": 15.238,
+            "samples": 672006,
+            "score": 0.731,
+            "seam": 0.088,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "field-b-pastoral",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Warm pastoral orchestral theme for a fantasy action game in a gentle natural world of meadows, forests and rivers. Full symphony orchestra: a singing oboe and flute melody answered by clarinets, lush legato strings, harp arpeggios, soft French horns, light pizzicato basses and a gentle tambourine and snare pulse. Bright, friendly and adventurous with a memorable lyrical tune, elegant classical style. G major, 112 BPM, steady tempo. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "c1072188f7756f59",
+      "takes": [
+        {
+          "file": "field-b-pastoral.mp3",
+          "seconds": 30.772,
+          "text": "field-b-pastoral.txt",
+          "loop": {
+            "file": "field-b-pastoral_loop.mp3",
+            "start": 8.29,
+            "end": 25.431,
+            "seconds": 17.142,
+            "samples": 755944,
+            "score": 0.466,
+            "seam": 0.141,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    },
+    {
+      "id": "field-c-battle",
+      "model": "lyria-3-clip-preview",
+      "prompt": "Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands. Full symphony orchestra: fast driving string ostinato, bold trombones and French horns carrying a strong melody, trumpet fanfares, thundering timpani, snare drum and crash cymbals, rushing woodwind runs. Thrilling, brave and energetic but bright rather than dark, heroic classical style. D minor resolving toward F major, 152 BPM, steady tempo. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "85dfb97cb639dbf0",
+      "takes": [
+        {
+          "file": "field-c-battle.mp3",
+          "seconds": 30.772,
+          "text": "field-c-battle.txt",
+          "loop": {
+            "file": "field-c-battle_loop.mp3",
+            "start": 3.088,
+            "end": 22.034,
+            "seconds": 18.946,
+            "samples": 835513,
+            "score": 0.479,
+            "seam": 0.516,
+            "song_seconds": 30.772
+          }
+        }
+      ]
+    }
+  ]
 }
