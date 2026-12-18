@@ -1,0 +1,30 @@
+# WORLD REROLL（仮）BGM のためし（12/18・しょーくん「交響楽団レベルに」）
+# 草原の冒険（戦い）の曲を、同じ フルオーケストラで 方向 3つ。えらんだ 方向で lyria-3.5 の 本番へ
+engine: lyria
+model: lyria-3-clip-preview
+takes: 1
+songs:
+  - id: field-a-heroic
+    prompt: >-
+      Grand symphonic adventure theme for a fantasy action game set on sunlit floating grassland islands.
+      Full symphony orchestra: a noble French horn and trumpet melody, sweeping violins, cellos and basses,
+      timpani and snare drum march rhythm, harp glissandos, bright cymbal accents.
+      Heroic, hopeful and majestic, like setting out on a great journey.
+      D major, 126 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field-b-pastoral
+    prompt: >-
+      Warm pastoral orchestral theme for a fantasy action game in a gentle natural world of meadows, forests and rivers.
+      Full symphony orchestra: a singing oboe and flute melody answered by clarinets, lush legato strings,
+      harp arpeggios, soft French horns, light pizzicato basses and a gentle tambourine and snare pulse.
+      Bright, friendly and adventurous with a memorable lyrical tune, elegant classical style.
+      G major, 112 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field-c-battle
+    prompt: >-
+      Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands.
+      Full symphony orchestra: fast driving string ostinato, bold trombones and French horns carrying a strong melody,
+      trumpet fanfares, thundering timpani, snare drum and crash cymbals, rushing woodwind runs.
+      Thrilling, brave and energetic but bright rather than dark, heroic classical style.
+      D minor resolving toward F major, 152 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
