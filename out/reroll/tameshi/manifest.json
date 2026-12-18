@@ -1,0 +1,7 @@
+{
+  "game": "reroll",
+  "set": "tameshi",
+  "engine": "lyria",
+  "request": "requests/reroll/tameshi.yml",
+  "songs": []
+}
