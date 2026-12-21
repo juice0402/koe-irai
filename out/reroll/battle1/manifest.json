@@ -1,0 +1,248 @@
+{
+  "game": "reroll",
+  "set": "battle1",
+  "engine": "lyria",
+  "request": "requests/reroll/battle1.yml",
+  "songs": [
+    {
+      "id": "field1-a",
+      "model": "lyria-3.5",
+      "prompt": "Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands. Full symphony orchestra: fast driving string ostinato, bold trombones and French horns carrying a strong melody, trumpet fanfares, thundering timpani, snare drum and crash cymbals, rushing woodwind runs. Thrilling, brave and energetic but bright rather than dark, heroic classical style. D minor resolving toward F major, 152 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "06ed2f468bc5ab7d",
+      "takes": [
+        {
+          "file": "field1-a.mp3",
+          "seconds": 123.011,
+          "text": "field1-a.txt",
+          "loop": {
+            "file": "field1-a_loop.mp3",
+            "start": 16.347,
+            "end": 80.348,
+            "seconds": 64.001,
+            "samples": 2822454,
+            "score": 0.743,
+            "seam": 0.128,
+            "song_seconds": 123.011
+          }
+        },
+        {
+          "file": "field1-a_2.mp3",
+          "seconds": 153.835,
+          "text": "field1-a_2.txt",
+          "loop": {
+            "file": "field1-a_2_loop.mp3",
+            "start": 24.59,
+            "end": 124.435,
+            "seconds": 99.845,
+            "samples": 4403170,
+            "score": 0.757,
+            "seam": 0.814,
+            "song_seconds": 153.835
+          }
+        }
+      ]
+    },
+    {
+      "id": "field1-b",
+      "model": "lyria-3.5",
+      "prompt": "Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands. Full symphony orchestra: brilliant trumpets carrying a strong melody over galloping staccato strings, French horn counter-melody, xylophone and piccolo accents, thundering timpani, snare drum and crash cymbals. Thrilling, brave and energetic but bright rather than dark, heroic classical style. E minor resolving toward G major, 160 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "6eaa05dda51504f3",
+      "takes": [
+        {
+          "file": "field1-b.mp3",
+          "seconds": 182.805,
+          "text": "field1-b.txt",
+          "loop": {
+            "file": "field1-b_loop.mp3",
+            "start": 33.46,
+            "end": 153.46,
+            "seconds": 120,
+            "samples": 5292003,
+            "score": 0.849,
+            "seam": 0.209,
+            "song_seconds": 182.805
+          }
+        },
+        {
+          "file": "field1-b_2.mp3",
+          "seconds": 179.853,
+          "text": "field1-b_2.txt",
+          "loop": {
+            "file": "field1-b_2_loop.mp3",
+            "start": 5.41,
+            "end": 161.41,
+            "seconds": 156,
+            "samples": 6879606,
+            "score": 0.79,
+            "seam": 0.209,
+            "song_seconds": 179.853
+          }
+        }
+      ]
+    },
+    {
+      "id": "field1-c",
+      "model": "lyria-3.5",
+      "prompt": "Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands. Full symphony orchestra: French horns and cellos in unison carrying a broad strong melody over a driving string ostinato, trombone and tuba punches, trumpet fanfares, thundering timpani, snare drum and crash cymbals. Thrilling, brave and determined but bright rather than dark, heroic classical style. G minor resolving toward B-flat major, 144 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "928c685ab57d80a1",
+      "takes": [
+        {
+          "file": "field1-c.mp3",
+          "seconds": 122.645,
+          "text": "field1-c.txt",
+          "loop": {
+            "file": "field1-c_loop.mp3",
+            "start": 12.957,
+            "end": 116.159,
+            "seconds": 103.202,
+            "samples": 4551215,
+            "score": 0.75,
+            "seam": 0.27,
+            "song_seconds": 122.645
+          }
+        },
+        {
+          "file": "field1-c_2.mp3",
+          "seconds": 177.763,
+          "text": "field1-c_2.txt",
+          "loop": {
+            "file": "field1-c_2_loop.mp3",
+            "start": 8.104,
+            "end": 158.963,
+            "seconds": 150.859,
+            "samples": 6652880,
+            "score": 0.742,
+            "seam": 0.274,
+            "song_seconds": 177.763
+          }
+        }
+      ]
+    },
+    {
+      "id": "field1-d",
+      "model": "lyria-3.5",
+      "prompt": "Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands. Full symphony orchestra: soaring first violins carrying a strong melody over fast spiccato strings, rushing flute and clarinet runs, bold French horns and trombones, trumpet fanfares, thundering timpani, snare drum and crash cymbals. Thrilling, brave and energetic but bright rather than dark, heroic classical style. A minor resolving toward C major, 156 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "c4f34f9c46d2d318",
+      "takes": [
+        {
+          "file": "field1-d.mp3",
+          "seconds": 178.495,
+          "text": "field1-d.txt",
+          "loop": {
+            "file": "field1-d_loop.mp3",
+            "start": 13.955,
+            "end": 165.956,
+            "seconds": 152.001,
+            "samples": 6703226,
+            "score": 0.643,
+            "seam": 0.041,
+            "song_seconds": 178.495
+          }
+        },
+        {
+          "file": "field1-d_2.mp3",
+          "seconds": 168.751,
+          "text": "field1-d_2.txt",
+          "loop": {
+            "file": "field1-d_2_loop.mp3",
+            "start": 72.33,
+            "end": 149.13,
+            "seconds": 76.8,
+            "samples": 3386881,
+            "score": 0.944,
+            "seam": 0.088,
+            "song_seconds": 168.751
+          }
+        }
+      ]
+    },
+    {
+      "id": "boss-boar",
+      "model": "lyria-3.5",
+      "prompt": "Fierce symphonic boss battle theme for a fantasy action game, a giant horned beast charging across a floating grassland island. Full symphony orchestra: pounding timpani and bass drum in a galloping rhythm, snarling trombones and tuba, urgent fast string ostinato, heroic French horns and trumpets carrying a strong melody, crash cymbals and snare drum rolls. Tense, powerful and thrilling, a big showdown that still feels brave and heroic, classical style. C minor, 168 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "749ad7db63d395b8",
+      "takes": [
+        {
+          "file": "boss-boar.mp3",
+          "seconds": 180.297,
+          "text": "boss-boar.txt",
+          "loop": {
+            "file": "boss-boar_loop.mp3",
+            "start": 51.873,
+            "end": 143.874,
+            "seconds": 92.001,
+            "samples": 4057241,
+            "score": 0.869,
+            "seam": 0.228,
+            "song_seconds": 180.297
+          }
+        },
+        {
+          "file": "boss-boar_2.mp3",
+          "seconds": 167.732,
+          "text": "boss-boar_2.txt",
+          "loop": {
+            "file": "boss-boar_2_loop.mp3",
+            "start": 32.554,
+            "end": 134.954,
+            "seconds": 102.4,
+            "samples": 4515835,
+            "score": 0.767,
+            "seam": 0.272,
+            "song_seconds": 167.732
+          }
+        }
+      ]
+    },
+    {
+      "id": "boss-golem",
+      "model": "lyria-3.5",
+      "prompt": "Massive symphonic boss battle theme for a fantasy action game, a towering stone giant on a floating snowy mountain island. Full symphony orchestra: heavy low brass chords from trombones and tuba, huge timpani and bass drum hits like giant footsteps, relentless cello and bass ostinato, icy celesta and glockenspiel sparkles, tubular bells, heroic French horns and trumpets carrying a strong melody. Weighty, grand and thrilling, a big showdown that still feels brave and heroic, classical style. B-flat minor, 138 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "20b37b7d27f17223",
+      "takes": [
+        {
+          "file": "boss-golem.mp3",
+          "seconds": 161.829,
+          "text": "boss-golem.txt",
+          "loop": {
+            "file": "boss-golem_loop.mp3",
+            "start": 55.078,
+            "end": 149.231,
+            "seconds": 94.153,
+            "samples": 4152163,
+            "score": 0.656,
+            "seam": 0.418,
+            "song_seconds": 161.829
+          }
+        },
+        {
+          "file": "boss-golem_2.mp3",
+          "seconds": 182.805,
+          "text": "boss-golem_2.txt",
+          "loop": {
+            "file": "boss-golem_2_loop.mp3",
+            "start": 16.138,
+            "end": 139.224,
+            "seconds": 123.086,
+            "samples": 5428111,
+            "score": 0.599,
+            "seam": 0.472,
+            "song_seconds": 182.805
+          }
+        }
+      ]
+    }
+  ]
+}
