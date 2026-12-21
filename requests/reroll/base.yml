@@ -1,0 +1,55 @@
+# WORLD REROLL（仮）BGM 本番 1回目の 前半：A ホーム・ペアの 部屋／B 装備・お店（12/21・しょーくん「1発で 通る ように しっかり」）
+# ためし（tameshi.yml）の えらび：A 勇ましい＝ホーム・マッチング／B のどか＝装備・お店（宿屋みたいな オフの 空気）
+# ためしで 通った 言い回しを その まま 土台に して、調・BPM・主役の 楽器だけ 変える。6曲 × 2本＝12本（lyria-3.5・約 150円）
+engine: lyria
+model: lyria-3.5
+takes: 2
+songs:
+  - id: home-asa
+    prompt: >-
+      Grand symphonic adventure theme for the home base of a fantasy action game, a sunlit floating grassland island in the morning.
+      Full symphony orchestra: a noble French horn and trumpet melody, sweeping violins, cellos and basses,
+      timpani and snare drum march rhythm, harp glissandos, bright cymbal accents.
+      Heroic, hopeful and majestic, like setting out on a great journey.
+      D major, 120 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: home-yu
+    prompt: >-
+      Warm symphonic adventure theme for the home base of a fantasy action game, a floating grassland island glowing at sunset.
+      Full symphony orchestra: a noble French horn melody answered by cellos, sweeping legato violins,
+      soft timpani rolls and a gentle snare drum march rhythm, harp arpeggios, a solo trumpet echoing the tune.
+      Proud, nostalgic and hopeful, like coming home after a great journey and getting ready for the next one.
+      B-flat major, 104 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: pair
+    prompt: >-
+      Grand symphonic adventure theme for the two-player lobby of a fantasy action game, two friends gathering before setting out together.
+      Full symphony orchestra: bright trumpet and French horn fanfares in call and response, sweeping violins, cellos and basses,
+      lively snare drum and timpani march rhythm, harp glissandos, bright cymbal accents, playful woodwind flourishes.
+      Heroic, cheerful and full of anticipation, like the moment just before a great journey begins.
+      E-flat major, 132 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: gear
+    prompt: >-
+      Warm pastoral orchestral theme for the equipment screen of a fantasy action game in a gentle natural world of meadows, forests and rivers.
+      Full symphony orchestra: a singing oboe and flute melody answered by clarinets, lush legato strings,
+      harp arpeggios, soft French horns, light pizzicato basses and a gentle tambourine and snare pulse.
+      Bright, friendly and adventurous with a memorable lyrical tune, elegant classical style.
+      G major, 112 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: shop-a
+    prompt: >-
+      Warm pastoral orchestral theme for a cozy village inn and shop in a fantasy action game, a restful break between adventures.
+      Full symphony orchestra: a mellow clarinet melody answered by a solo cello and bassoon, lush legato strings,
+      harp arpeggios, soft French horns, light pizzicato basses and a gentle tambourine pulse.
+      Relaxed, friendly and comforting with a memorable lyrical tune, elegant classical style.
+      F major, 100 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: shop-b
+    prompt: >-
+      Cheerful pastoral orchestral theme for a lively market of small shops in a fantasy action game, browsing gear between adventures.
+      Full symphony orchestra: a playful flute and piccolo melody answered by oboes, bouncing pizzicato strings,
+      glockenspiel and harp sparkles, soft French horns, light basses and a gentle tambourine and snare pulse.
+      Bright, friendly and a little playful with a memorable lyrical tune, elegant classical style.
+      A major, 118 BPM, steady tempo. Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
