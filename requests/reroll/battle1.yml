@@ -1,0 +1,62 @@
+# WORLD REROLL（仮）BGM 本番 1回目の 後半：C 戦闘（浅い 所 ロール 0〜19 の 4曲・界主 2曲）（12/21）
+# ためし（tameshi.yml）の えらび：C 戦い＝その まま 戦闘曲。「戦闘の 曲数は 妥協しない・入るたびに ちがう 曲」
+# ためしで 通った 言い回しを 土台に して、調・BPM・主役の 楽器を 曲ごとに 変える。6曲 × 2本＝12本（lyria-3.5・約 150円）
+# 界主：boss-boar＝草原の 大角の けもの（突進）／boss-golem＝雪山の 巨人（重い 一撃）
+engine: lyria
+model: lyria-3.5
+takes: 2
+songs:
+  - id: field1-a
+    prompt: >-
+      Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands.
+      Full symphony orchestra: fast driving string ostinato, bold trombones and French horns carrying a strong melody,
+      trumpet fanfares, thundering timpani, snare drum and crash cymbals, rushing woodwind runs.
+      Thrilling, brave and energetic but bright rather than dark, heroic classical style.
+      D minor resolving toward F major, 152 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field1-b
+    prompt: >-
+      Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands.
+      Full symphony orchestra: brilliant trumpets carrying a strong melody over galloping staccato strings,
+      French horn counter-melody, xylophone and piccolo accents, thundering timpani, snare drum and crash cymbals.
+      Thrilling, brave and energetic but bright rather than dark, heroic classical style.
+      E minor resolving toward G major, 160 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field1-c
+    prompt: >-
+      Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands.
+      Full symphony orchestra: French horns and cellos in unison carrying a broad strong melody over a driving string ostinato,
+      trombone and tuba punches, trumpet fanfares, thundering timpani, snare drum and crash cymbals.
+      Thrilling, brave and determined but bright rather than dark, heroic classical style.
+      G minor resolving toward B-flat major, 144 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field1-d
+    prompt: >-
+      Exciting symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands.
+      Full symphony orchestra: soaring first violins carrying a strong melody over fast spiccato strings,
+      rushing flute and clarinet runs, bold French horns and trombones, trumpet fanfares, thundering timpani, snare drum and crash cymbals.
+      Thrilling, brave and energetic but bright rather than dark, heroic classical style.
+      A minor resolving toward C major, 156 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: boss-boar
+    prompt: >-
+      Fierce symphonic boss battle theme for a fantasy action game, a giant horned beast charging across a floating grassland island.
+      Full symphony orchestra: pounding timpani and bass drum in a galloping rhythm, snarling trombones and tuba,
+      urgent fast string ostinato, heroic French horns and trumpets carrying a strong melody, crash cymbals and snare drum rolls.
+      Tense, powerful and thrilling, a big showdown that still feels brave and heroic, classical style.
+      C minor, 168 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: boss-golem
+    prompt: >-
+      Massive symphonic boss battle theme for a fantasy action game, a towering stone giant on a floating snowy mountain island.
+      Full symphony orchestra: heavy low brass chords from trombones and tuba, huge timpani and bass drum hits like giant footsteps,
+      relentless cello and bass ostinato, icy celesta and glockenspiel sparkles, tubular bells, heroic French horns and trumpets carrying a strong melody.
+      Weighty, grand and thrilling, a big showdown that still feels brave and heroic, classical style.
+      B-flat minor, 138 BPM, steady tempo. High energy from the very first second, no slow intro.
+      Rich concert-hall recording with natural reverb.
+      Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
