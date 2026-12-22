@@ -1,0 +1,248 @@
+{
+  "game": "reroll",
+  "set": "boss2",
+  "engine": "lyria",
+  "request": "requests/reroll/boss2.yml",
+  "songs": [
+    {
+      "id": "boss-fennec",
+      "model": "lyria-3.5",
+      "prompt": "Fierce symphonic boss battle theme for a fantasy action game, a huge swift desert fox racing through a sandstorm on a floating desert island. Full symphony orchestra: whirling fast string runs and darting staccato woodwinds, a sinuous oboe and English horn melody doubled by trumpets, driving tambourine, frame drum and snare, heroic French horns, punchy trombones, crash cymbals. Agile, tense and thrilling, a big showdown that still feels brave and heroic, classical style. A minor, 164 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "c512c01a7b69f7e4",
+      "takes": [
+        {
+          "file": "boss-fennec.mp3",
+          "seconds": 141.845,
+          "text": "boss-fennec.txt",
+          "loop": {
+            "file": "boss-fennec_loop.mp3",
+            "start": 17.508,
+            "end": 125.509,
+            "seconds": 108.001,
+            "samples": 4762842,
+            "score": 0.832,
+            "seam": 0.251,
+            "song_seconds": 141.845
+          }
+        },
+        {
+          "file": "boss-fennec_2.mp3",
+          "seconds": 103.575,
+          "text": "boss-fennec_2.txt",
+          "loop": {
+            "file": "boss-fennec_2_loop.mp3",
+            "start": 23.661,
+            "end": 89.661,
+            "seconds": 66,
+            "samples": 2910604,
+            "score": 0.861,
+            "seam": 0.081,
+            "song_seconds": 103.576
+          }
+        }
+      ]
+    },
+    {
+      "id": "boss-flame",
+      "model": "lyria-3.5",
+      "prompt": "Blazing symphonic boss battle theme for a fantasy action game, a great spirit of fire on a floating volcano island. Full symphony orchestra: roaring trombones and tuba, flaring trumpet fanfares, hammering anvil and timpani, furious tremolo strings, heroic French horns carrying a strong melody, piccolo sparks, crash cymbals and tam-tam. Burning, powerful and thrilling, a big showdown that still feels brave and heroic, classical style. E minor, 172 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "d555aea398ec1c18",
+      "takes": [
+        {
+          "file": "boss-flame.mp3",
+          "seconds": 135.863,
+          "text": "boss-flame.txt",
+          "loop": {
+            "file": "boss-flame_loop.mp3",
+            "start": 14.187,
+            "end": 104.535,
+            "seconds": 90.348,
+            "samples": 3984351,
+            "score": 0.802,
+            "seam": 0.81,
+            "song_seconds": 135.863
+          }
+        },
+        {
+          "file": "boss-flame_2.mp3",
+          "seconds": 132.075,
+          "text": "boss-flame_2.txt",
+          "loop": {
+            "file": "boss-flame_2_loop.mp3",
+            "start": 12.26,
+            "end": 114.66,
+            "seconds": 102.4,
+            "samples": 4515839,
+            "score": 0.898,
+            "seam": 0.097,
+            "song_seconds": 132.075
+          }
+        }
+      ]
+    },
+    {
+      "id": "boss-sprout",
+      "model": "lyria-3.5",
+      "prompt": "Primal symphonic boss battle theme for a fantasy action game, an ancient lord of the forest on a floating woodland island. Full symphony orchestra: earthy low strings and bassoons in a stomping ostinato, wild clarinet and flute runs, wooden percussion and timpani, bold French horns carrying a strong melody answered by trombones, harp flourishes, crash cymbals. Wild, mysterious and thrilling, a big showdown that still feels brave and heroic, classical style. D minor, 150 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "0a48af815e09572b",
+      "takes": [
+        {
+          "file": "boss-sprout.mp3",
+          "seconds": 180.454,
+          "text": "boss-sprout.txt",
+          "loop": {
+            "file": "boss-sprout_loop.mp3",
+            "start": 5.224,
+            "end": 139.625,
+            "seconds": 134.4,
+            "samples": 5927046,
+            "score": 0.788,
+            "seam": 0.035,
+            "song_seconds": 180.454
+          }
+        },
+        {
+          "file": "boss-sprout_2.mp3",
+          "seconds": 133.564,
+          "text": "boss-sprout_2.txt",
+          "loop": {
+            "file": "boss-sprout_2_loop.mp3",
+            "start": 39.149,
+            "end": 115.949,
+            "seconds": 76.8,
+            "samples": 3386878,
+            "score": 0.85,
+            "seam": 0.109,
+            "song_seconds": 133.564
+          }
+        }
+      ]
+    },
+    {
+      "id": "boss-prism",
+      "model": "lyria-3.5",
+      "prompt": "Glittering symphonic boss battle theme for a fantasy action game, a proud crystal queen on a floating crystal cave island. Full symphony orchestra: icy high violins carrying a strong elegant melody, sparkling celesta, glockenspiel and harp arpeggios, urgent cello and bass ostinato, noble French horns and trumpets, snare drum and timpani, crash cymbals. Elegant, cold and thrilling, a big showdown that still feels brave and heroic, classical style. F-sharp minor, 158 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "4c96bbbb078fc37a",
+      "takes": [
+        {
+          "file": "boss-prism.mp3",
+          "seconds": 181.42,
+          "text": "boss-prism.txt",
+          "loop": {
+            "file": "boss-prism_loop.mp3",
+            "start": 34.064,
+            "end": 149.264,
+            "seconds": 115.2,
+            "samples": 5080320,
+            "score": 0.948,
+            "seam": 0.324,
+            "song_seconds": 181.42
+          }
+        },
+        {
+          "file": "boss-prism_2.mp3",
+          "seconds": 178.469,
+          "text": "boss-prism_2.txt",
+          "loop": {
+            "file": "boss-prism_2_loop.mp3",
+            "start": 62.949,
+            "end": 171.75,
+            "seconds": 108.801,
+            "samples": 4798122,
+            "score": 0.667,
+            "seam": 0.319,
+            "song_seconds": 178.469
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-a",
+      "model": "lyria-3.5",
+      "prompt": "Ominous grand symphonic final boss theme for a fantasy action game, a colossal king who swallows the stars, appearing in a night sky above floating islands. Full symphony orchestra: massive low brass and pipe organ chords, tolling tubular bells, relentless string ostinato, heroic French horns and trumpets carrying a strong solemn melody, huge timpani and bass drum, tam-tam, shimmering high strings. Vast, awe-inspiring and tense, the greatest showdown of the adventure, classical style. C-sharp minor, 140 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "9844acaf5bf4da08",
+      "takes": [
+        {
+          "file": "king-a.mp3",
+          "seconds": 169.9,
+          "text": "king-a.txt",
+          "loop": {
+            "file": "king-a_loop.mp3",
+            "start": 17.392,
+            "end": 126.974,
+            "seconds": 109.582,
+            "samples": 4832577,
+            "score": 0.924,
+            "seam": 0.189,
+            "song_seconds": 169.9
+          }
+        },
+        {
+          "file": "king-a_2.mp3",
+          "seconds": 168.934,
+          "text": "king-a_2.txt",
+          "loop": {
+            "file": "king-a_2_loop.mp3",
+            "start": 74.838,
+            "end": 150.482,
+            "seconds": 75.644,
+            "samples": 3335915,
+            "score": 0.648,
+            "seam": 0.301,
+            "song_seconds": 168.934
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-b",
+      "model": "lyria-3.5",
+      "prompt": "Desperate heroic symphonic final boss theme for a fantasy action game, the last push against a colossal king who swallows the stars. Full symphony orchestra: full orchestra at full power, racing string ostinato, blazing trumpets and French horns carrying a soaring heroic melody, pounding timpani, bass drum and snare, pipe organ swells, tubular bells, crash cymbals. Urgent, overwhelming and triumphant in spirit, the climax of the adventure, classical style. C-sharp minor rising toward E major, 176 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "e2c9d8e22bd238fe",
+      "takes": [
+        {
+          "file": "king-b.mp3",
+          "seconds": 122.802,
+          "text": "king-b.txt",
+          "loop": {
+            "file": "king-b_loop.mp3",
+            "start": 38.359,
+            "end": 112.503,
+            "seconds": 74.144,
+            "samples": 3269751,
+            "score": 0.721,
+            "seam": 0.172,
+            "song_seconds": 122.802
+          }
+        },
+        {
+          "file": "king-b_2.mp3",
+          "seconds": 160.287,
+          "text": "king-b_2.txt",
+          "loop": {
+            "file": "king-b_2_loop.mp3",
+            "start": 22.5,
+            "end": 135.441,
+            "seconds": 112.941,
+            "samples": 4980677,
+            "score": 0.781,
+            "seam": 0.408,
+            "song_seconds": 160.287
+          }
+        }
+      ]
+    }
+  ]
+}
