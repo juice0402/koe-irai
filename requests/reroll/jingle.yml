@@ -1,0 +1,19 @@
+# WORLD REROLL（仮）ジングル 2つ（帰還成功・冒険終了）（12/22）
+# 30秒の clip で 2本ずつ。ループ版は 作らない（1回だけ 鳴らす）
+engine: lyria
+model: lyria-3-clip-preview
+takes: 2
+loop: false
+songs:
+  - id: jingle-win
+    prompt: >-
+      A short triumphant orchestral victory fanfare for a fantasy action game, the hero returns home safely with all the treasure. Full symphony orchestra:
+      bright trumpets and French horns, sweeping strings, harp glissando, timpani roll and a final crash cymbal. Joyful and proud. D major, 132 BPM. The
+      fanfare lasts about twelve seconds and ends with one strong held final chord, followed by silence. Rich concert-hall recording with natural reverb.
+      Instrumental only, no vocals.
+  - id: jingle-lose
+    prompt: >-
+      A short gentle orchestral cue for a fantasy action game, the adventure ends at sunset and the tired hero sits down to rest. Full symphony orchestra: a
+      warm solo French horn and cello melody, soft legato strings, harp, a quiet clarinet answer. Wistful but comforting and hopeful, never sad or scary.
+      B-flat major, 80 BPM. The cue lasts about twelve seconds and ends with one soft held final chord, followed by silence. Rich concert-hall recording
+      with natural reverb. Instrumental only, no vocals.
