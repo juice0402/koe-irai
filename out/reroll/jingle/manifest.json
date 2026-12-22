@@ -1,0 +1,48 @@
+{
+  "game": "reroll",
+  "set": "jingle",
+  "engine": "lyria",
+  "request": "requests/reroll/jingle.yml",
+  "songs": [
+    {
+      "id": "jingle-win",
+      "model": "lyria-3-clip-preview",
+      "prompt": "A short triumphant orchestral victory fanfare for a fantasy action game, the hero returns home safely with all the treasure. Full symphony orchestra: bright trumpets and French horns, sweeping strings, harp glissando, timpani roll and a final crash cymbal. Joyful and proud. D major, 132 BPM. The fanfare lasts about twelve seconds and ends with one strong held final chord, followed by silence. Rich concert-hall recording with natural reverb. Instrumental only, no vocals.",
+      "loop": false,
+      "wav": false,
+      "key": "ab49bf90f03c2478",
+      "takes": [
+        {
+          "file": "jingle-win.mp3",
+          "seconds": 27.873,
+          "text": "jingle-win.txt"
+        },
+        {
+          "file": "jingle-win_2.mp3",
+          "seconds": 26.358,
+          "text": "jingle-win_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "jingle-lose",
+      "model": "lyria-3-clip-preview",
+      "prompt": "A short gentle orchestral cue for a fantasy action game, the adventure ends at sunset and the tired hero sits down to rest. Full symphony orchestra: a warm solo French horn and cello melody, soft legato strings, harp, a quiet clarinet answer. Wistful but comforting and hopeful, never sad or scary. B-flat major, 80 BPM. The cue lasts about twelve seconds and ends with one soft held final chord, followed by silence. Rich concert-hall recording with natural reverb. Instrumental only, no vocals.",
+      "loop": false,
+      "wav": false,
+      "key": "e9c60684489fd37b",
+      "takes": [
+        {
+          "file": "jingle-lose.mp3",
+          "seconds": 28.186,
+          "text": "jingle-lose.txt"
+        },
+        {
+          "file": "jingle-lose_2.mp3",
+          "seconds": 28.212,
+          "text": "jingle-lose_2.txt"
+        }
+      ]
+    }
+  ]
+}
