@@ -1,0 +1,248 @@
+{
+  "game": "reroll",
+  "set": "special",
+  "engine": "lyria",
+  "request": "requests/reroll/special.yml",
+  "songs": [
+    {
+      "id": "sp-gold",
+      "model": "lyria-3.5",
+      "prompt": "Glittering triumphant symphonic battle theme for a fantasy action game, a golden treasure land of temples and treasure chests on a floating island. Full symphony orchestra: brilliant trumpet and French horn fanfares carrying a strong melody, shimmering cymbals, glockenspiel and harp glissandos, marching strings, snare drum and timpani, triangle and tambourine. Rich, proud and exciting, a lucky rewarding battle, heroic classical style. E-flat major, 138 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "3a3c10d73bd728df",
+      "takes": [
+        {
+          "file": "sp-gold.mp3",
+          "seconds": 169.378,
+          "text": "sp-gold.txt",
+          "loop": {
+            "file": "sp-gold_loop.mp3",
+            "start": 46.881,
+            "end": 156.292,
+            "seconds": 109.411,
+            "samples": 4825026,
+            "score": 0.929,
+            "seam": 0.186,
+            "song_seconds": 169.378
+          }
+        },
+        {
+          "file": "sp-gold_2.mp3",
+          "seconds": 160.94,
+          "text": "sp-gold_2.txt",
+          "loop": {
+            "file": "sp-gold_2_loop.mp3",
+            "start": 18.297,
+            "end": 131.238,
+            "seconds": 112.941,
+            "samples": 4980703,
+            "score": 0.888,
+            "seam": 0.051,
+            "song_seconds": 160.94
+          }
+        }
+      ]
+    },
+    {
+      "id": "sp-gem",
+      "model": "lyria-3.5",
+      "prompt": "Sparkling elegant symphonic battle theme for a fantasy action game, a paradise of giant gemstones on a floating crystal island. Full symphony orchestra: celesta, harp and glockenspiel sparkles, a graceful violin and flute melody, light spiccato strings, soft French horns, clarinet runs, triangle, snare drum and timpani. Bright, graceful and exciting, a lucky rewarding battle, classical style. A major, 144 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "fe569535e3057054",
+      "takes": [
+        {
+          "file": "sp-gem.mp3",
+          "seconds": 162.403,
+          "text": "sp-gem.txt",
+          "loop": {
+            "file": "sp-gem_loop.mp3",
+            "start": 12.144,
+            "end": 131.317,
+            "seconds": 119.173,
+            "samples": 5255546,
+            "score": 0.927,
+            "seam": 0.615,
+            "song_seconds": 162.403
+          }
+        },
+        {
+          "file": "sp-gem_2.mp3",
+          "seconds": 162.116,
+          "text": "sp-gem_2.txt",
+          "loop": {
+            "file": "sp-gem_2_loop.mp3",
+            "start": 34.482,
+            "end": 148.081,
+            "seconds": 113.6,
+            "samples": 5009753,
+            "score": 0.855,
+            "seam": 0.533,
+            "song_seconds": 162.116
+          }
+        }
+      ]
+    },
+    {
+      "id": "sp-slime",
+      "model": "lyria-3.5",
+      "prompt": "Playful bouncy symphonic battle theme for a fantasy action game, a huge swarm of small jelly creatures hopping all over a floating grassland island. Full symphony orchestra: bouncing pizzicato strings, a comical tuba and bassoon bass line, a cheeky clarinet and xylophone melody, woodblocks, piccolo chirps, muted trumpets, snare drum and timpani. Funny, lively and energetic, a lighthearted battle, classical style. C major, 152 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "3821fec79935ff47",
+      "takes": [
+        {
+          "file": "sp-slime.mp3",
+          "seconds": 172.852,
+          "text": "sp-slime.txt",
+          "loop": {
+            "file": "sp-slime_loop.mp3",
+            "start": 35.689,
+            "end": 138.089,
+            "seconds": 102.4,
+            "samples": 4515840,
+            "score": 0.927,
+            "seam": 0.153,
+            "song_seconds": 172.852
+          }
+        },
+        {
+          "file": "sp-slime_2.mp3",
+          "seconds": 179.827,
+          "text": "sp-slime_2.txt",
+          "loop": {
+            "file": "sp-slime_2_loop.mp3",
+            "start": 6.409,
+            "end": 123.207,
+            "seconds": 116.798,
+            "samples": 5150803,
+            "score": 0.776,
+            "seam": 0.496,
+            "song_seconds": 179.827
+          }
+        }
+      ]
+    },
+    {
+      "id": "sp-awaken",
+      "model": "lyria-3.5",
+      "prompt": "Surging heroic symphonic battle theme for a fantasy action game, a land of golden pillars and magic circles where the hero's power awakens. Full symphony orchestra: soaring French horns and trumpets carrying a powerful heroic melody, rushing string runs, harp glissandos, bold trombones, thundering timpani, snare drum and crash cymbals, tubular bells. Empowered, radiant and unstoppable, the feeling of overwhelming strength, classical style. D major, 162 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "060dcd9678ddeac0",
+      "takes": [
+        {
+          "file": "sp-awaken.mp3",
+          "seconds": 160.287,
+          "text": "sp-awaken.txt",
+          "loop": {
+            "file": "sp-awaken_loop.mp3",
+            "start": 30.418,
+            "end": 129.616,
+            "seconds": 99.198,
+            "samples": 4374640,
+            "score": 0.554,
+            "seam": 0.032,
+            "song_seconds": 160.287
+          }
+        },
+        {
+          "file": "sp-awaken_2.mp3",
+          "seconds": 181.995,
+          "text": "sp-awaken_2.txt",
+          "loop": {
+            "file": "sp-awaken_2_loop.mp3",
+            "start": 8.916,
+            "end": 143.916,
+            "seconds": 135,
+            "samples": 5953500,
+            "score": 0.877,
+            "seam": 0.029,
+            "song_seconds": 181.995
+          }
+        }
+      ]
+    },
+    {
+      "id": "sp-sanct",
+      "model": "lyria-3.5",
+      "prompt": "Gentle flowing symphonic theme for a fantasy action game, a healing sanctuary of waterfalls and lily ponds on a floating island, a calm battle with little danger. Full symphony orchestra: a tender flute and oboe melody, warm legato strings, rippling harp arpeggios, soft French horns, light pizzicato basses, celesta, a gentle tambourine and timpani pulse. Peaceful, refreshing and hopeful with a quiet forward motion, classical style. F major, 104 BPM, steady tempo. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "2b49a4b26ad1587c",
+      "takes": [
+        {
+          "file": "sp-sanct.mp3",
+          "seconds": 156.63,
+          "text": "sp-sanct.txt",
+          "loop": {
+            "file": "sp-sanct_loop.mp3",
+            "start": 30.65,
+            "end": 146.701,
+            "seconds": 116.05,
+            "samples": 5117821,
+            "score": 0.651,
+            "seam": 0.373,
+            "song_seconds": 156.63
+          }
+        },
+        {
+          "file": "sp-sanct_2.mp3",
+          "seconds": 166.87,
+          "text": "sp-sanct_2.txt",
+          "loop": {
+            "file": "sp-sanct_2_loop.mp3",
+            "start": 37.361,
+            "end": 129.667,
+            "seconds": 92.306,
+            "samples": 4070701,
+            "score": 0.802,
+            "seam": 0.192,
+            "song_seconds": 166.87
+          }
+        }
+      ]
+    },
+    {
+      "id": "sp-star",
+      "model": "lyria-3.5",
+      "prompt": "Wondrous shimmering symphonic battle theme for a fantasy action game, a night world of falling stars on a floating blue meadow island. Full symphony orchestra: twinkling celesta, glockenspiel and harp, a soaring violin melody answered by French horns, pulsing low strings, flute and piccolo runs like shooting stars, suspended cymbal swells, snare drum and timpani. Magical, vast and exciting, a rare lucky battle under the stars, classical style. B major, 146 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.",
+      "loop": true,
+      "wav": false,
+      "key": "816d10ca1610ec0c",
+      "takes": [
+        {
+          "file": "sp-star.mp3",
+          "seconds": 181.864,
+          "text": "sp-star.txt",
+          "loop": {
+            "file": "sp-star_loop.mp3",
+            "start": 49.644,
+            "end": 164.844,
+            "seconds": 115.2,
+            "samples": 5080320,
+            "score": 0.561,
+            "seam": 0.215,
+            "song_seconds": 181.864
+          }
+        },
+        {
+          "file": "sp-star_2.mp3",
+          "seconds": 152.398,
+          "text": "sp-star_2.txt",
+          "loop": {
+            "file": "sp-star_2_loop.mp3",
+            "start": 46.486,
+            "end": 142.816,
+            "seconds": 96.33,
+            "samples": 4248159,
+            "score": 0.72,
+            "seam": 0.015,
+            "song_seconds": 152.398
+          }
+        }
+      ]
+    }
+  ]
+}
