@@ -1,0 +1,52 @@
+# WORLD REROLL（仮）BGM 本番：フィールド 深い（ロール 40〜）4曲と 突発イベント 1曲（12/22・しょーくん「全部 やっちゃって〜」）
+# 土台の 12曲（base.yml・battle1.yml）と 同じ 言い回しに、「はじめの 主題が その まま もどって くる」構成の 1文を 足した
+# 5曲 × 2本＝10本（lyria-3.5）
+engine: lyria
+model: lyria-3.5
+takes: 2
+songs:
+  - id: field3-a
+    prompt: >-
+      Epic, relentless symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands, in the most dangerous depths of
+      the adventure. Full symphony orchestra: full brass section carrying a mighty melody over a relentless string ostinato, pounding timpani and bass drum,
+      snare drum rolls, tubular bells, crash cymbals, racing woodwind runs. Grand, fierce and unstoppable yet still heroic, classical style. F-sharp minor,
+      170 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece
+      opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same
+      orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game
+      BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field3-b
+    prompt: >-
+      Epic, relentless symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands, in the most dangerous depths of
+      the adventure. Full symphony orchestra: furious violin runs, French horns and trumpets in octaves carrying a strong melody, snarling trombones and
+      tuba, pounding timpani and bass drum, snare drum, tam-tam and crash cymbals. Grand, fierce and unstoppable yet still heroic, classical style. C-sharp
+      minor, 176 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the
+      piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the
+      same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable
+      game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field3-c
+    prompt: >-
+      Epic, relentless symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands, in the most dangerous depths of
+      the adventure. Full symphony orchestra: heavy marching low strings and tuba, a broad noble melody from French horns and cellos, blazing trumpet
+      answers, pipe organ pedal, pounding timpani and bass drum, snare drum and crash cymbals. Grand, fierce and unstoppable yet still heroic, classical
+      style. G minor, 160 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb.
+      Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for
+      note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing
+      down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: field3-d
+    prompt: >-
+      Epic, relentless symphonic battle theme for a fantasy action game with huge swarms of monsters on floating islands, in the most dangerous depths of
+      the adventure. Full symphony orchestra: soaring violins and trumpets carrying a heroic melody over galloping strings, trombone and French horn
+      chorale, piccolo and xylophone flashes, pounding timpani and bass drum, snare drum and crash cymbals. Grand, fierce and unstoppable yet still heroic,
+      classical style. B-flat minor resolving toward D-flat major, 168 BPM, steady tempo. High energy from the very first second, no slow intro. Rich
+      concert-hall recording with natural reverb. Structure: the piece opens directly with the main theme, moves to one contrasting middle section, and then
+      the main theme returns in full, note for note with the same orchestration, key and tempo as the opening, so the music can repeat seamlessly. No
+      introduction, no ending cadence, no slowing down. Loopable game BGM with consistent energy, no fade-out. Instrumental only, no vocals.
+  - id: event
+    prompt: >-
+      Festive exciting symphonic theme for a sudden lucky bonus event in a fantasy action game, treasures and power-ups raining down on floating islands.
+      Full symphony orchestra: bright trumpet fanfares, sparkling glockenspiel, xylophone and piccolo, bouncing strings, cheerful French horns, tambourine,
+      snare drum, timpani and crash cymbals. Joyful, fast and rewarding, a short burst of celebration in the middle of a battle, classical style. D major,
+      170 BPM, steady tempo. High energy from the very first second, no slow intro. Rich concert-hall recording with natural reverb. Structure: the piece
+      opens directly with the main theme, moves to one contrasting middle section, and then the main theme returns in full, note for note with the same
+      orchestration, key and tempo as the opening, so the music can repeat seamlessly. No introduction, no ending cadence, no slowing down. Loopable game
+      BGM with consistent energy, no fade-out. Instrumental only, no vocals.
